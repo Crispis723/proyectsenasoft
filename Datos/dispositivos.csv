@@ -1,0 +1,81 @@
+id_dispositivo,id_estudiante,marca,modelo,sistema_operativo,version_so,ram_gb,almacenamiento_gb,anio_fabricacion,tipo_pantalla,resolucion,bateria_mah,fecha_registro,estado
+1,33,Xiaomi,Xiaomi Redmi 9A,Android,12.0,6,128,2021,IPS,720x1280,5694,2025-02-05,Activo
+2,30,Infinix,Infinix Hot 11,Android,12.0,2,32,2024,LCD,720x1600,5620,2025-05-05,Activo
+3,52,Motorola,Motorola Moto G32,Android,10.0,2,64,2023,LCD,1080x2400,4506,2025-05-29,Activo
+4,87,Xiaomi,Xiaomi Redmi 9A,Android,11.0,6,32,2023,LCD,720x1280,4617,2025-09-07,Activo
+5,13,Xiaomi,Xiaomi Redmi 10,Android,11.0,6,64,2024,LCD,720x1280,4017,2025-09-04,Activo
+6,64,Realme,Realme C25,Android,12.0,4,32,2022,LCD,1080x2400,5220,2025-07-12,Activo
+7,111,Realme,Realme C35,Android,11.0,2,64,2022,AMOLED,720x1280,4295,2025-03-07,Activo
+8,17,Samsung,Samsung Galaxy A04,Android,12.0,3,32,2024,AMOLED,720x1600,4771,2024-10-27,Activo
+9,50,Motorola,Motorola Moto G22,Android,14.0,6,64,2020,IPS,720x1280,4452,2024-04-28,Activo
+10,149,Nokia,Nokia G20,Android,10.0,6,128,2020,LCD,720x1600,4185,2025-01-29,Activo
+11,136,Motorola,Motorola Moto G22,Android,10.0,2,32,2023,LCD,1080x2400,5235,2024-08-10,Activo
+12,109,Infinix,Infinix Hot 11,Android,13.0,4,64,2024,IPS,1080x2400,4296,2025-08-20,Activo
+13,34,Samsung,Samsung Galaxy A04,Android,10.0,3,64,2024,AMOLED,1080x2400,5900,2025-08-12,Activo
+14,119,Motorola,Motorola Moto G32,Android,12.0,2,64,2021,LCD,720x1280,5259,2024-10-02,Activo
+15,88,Nokia,Nokia G20,Android,14.0,4,64,2020,LCD,1080x2400,4607,2025-05-29,Activo
+16,73,Xiaomi,Xiaomi Redmi 10,Android,14.0,2,32,2024,LCD,720x1280,5297,2025-05-31,Activo
+17,20,Huawei,Huawei Y6,Android,11.0,3,128,2023,LCD,720x1280,5610,2024-08-26,Activo
+18,108,Nokia,Nokia G20,Android,11.0,4,32,2021,IPS,1080x2400,4397,2024-09-04,Activo
+19,130,Samsung,Samsung Galaxy A23,Android,13.0,6,128,2022,AMOLED,720x1280,4187,2024-10-26,Activo
+20,53,Motorola,Motorola Moto G22,Android,13.0,2,32,2023,IPS,720x1600,4963,2025-06-13,Activo
+21,86,Infinix,Infinix Hot 11,Android,13.0,2,64,2023,AMOLED,720x1600,4381,2024-03-12,Activo
+22,60,Tecno,Tecno Spark 8,Android,13.0,2,32,2022,LCD,720x1280,4551,2024-10-25,Activo
+23,89,Tecno,Tecno Spark 8,Android,10.0,4,64,2023,IPS,1080x2400,5494,2024-06-14,Activo
+24,107,Huawei,Huawei Y6,Android,14.0,2,128,2021,IPS,720x1280,5816,2025-08-12,Activo
+25,38,Motorola,Motorola Moto E20,Android,11.0,3,32,2020,LCD,720x1600,5092,2024-06-08,Activo
+26,9,Tecno,Tecno Spark 8,Android,10.0,6,64,2020,IPS,720x1600,5082,2025-07-19,Activo
+27,126,Samsung,Samsung Galaxy A13,Android,11.0,3,128,2022,IPS,720x1600,5815,2025-09-01,Activo
+28,117,Huawei,Huawei Y6,Android,10.0,2,128,2022,LCD,720x1600,5108,2025-04-28,Activo
+29,27,OPPO,OPPO A16,Android,10.0,6,128,2021,IPS,720x1600,4180,2025-05-02,Activo
+30,41,Samsung,Samsung Galaxy A04,Android,14.0,2,32,2022,LCD,720x1280,4302,2024-08-03,Activo
+31,94,Motorola,Motorola Moto E20,Android,13.0,4,64,2022,AMOLED,1080x2400,4673,2025-02-02,Activo
+32,28,Samsung,Samsung Galaxy A23,Android,14.0,2,128,2020,AMOLED,720x1280,5577,2024-12-24,Activo
+33,36,Samsung,Samsung Galaxy A23,Android,11.0,3,32,2020,IPS,720x1600,4951,2025-02-02,Activo
+34,35,Infinix,Infinix Hot 11,Android,13.0,6,32,2021,AMOLED,1080x2400,5951,2025-09-09,Activo
+35,65,Samsung,Samsung Galaxy A04,Android,10.0,2,32,2023,IPS,1080x2400,4124,2024-04-13,Activo
+36,55,Samsung,Samsung Galaxy A04,Android,10.0,4,32,2021,AMOLED,1080x2400,5026,2025-07-23,Activo
+37,101,Samsung,Samsung Galaxy A13,Android,11.0,4,128,2022,AMOLED,1080x2400,5877,2025-05-13,Activo
+38,39,Samsung,Samsung Galaxy A23,Android,13.0,3,64,2023,IPS,1080x2400,4430,2025-04-30,Activo
+39,68,Tecno,Tecno Spark 8,Android,10.0,4,128,2021,LCD,1080x2400,4761,2024-03-20,Activo
+40,12,Tecno,Tecno Spark 8,Android,14.0,2,32,2024,AMOLED,720x1600,4596,2025-06-09,Activo
+41,26,Realme,Realme C25,Android,10.0,3,128,2020,IPS,1080x2400,5473,2025-09-15,Activo
+42,48,Samsung,Samsung Galaxy A04,Android,11.0,2,128,2022,IPS,1080x2400,5568,2024-11-07,Activo
+43,118,OPPO,OPPO A16,Android,10.0,6,128,2023,IPS,720x1280,5658,2024-09-14,Activo
+44,116,Motorola,Motorola Moto G32,Android,10.0,4,32,2022,LCD,720x1280,5455,2024-05-18,Activo
+45,58,OPPO,OPPO A16,Android,12.0,3,32,2021,LCD,720x1280,4704,2024-08-29,Activo
+46,49,Samsung,Samsung Galaxy A04,Android,11.0,4,128,2023,IPS,1080x2400,4132,2024-07-09,Activo
+47,90,Tecno,Tecno Spark 8,Android,14.0,3,64,2020,AMOLED,720x1280,5090,2025-03-10,Activo
+48,115,Motorola,Motorola Moto E20,Android,12.0,3,32,2024,LCD,720x1600,5040,2024-06-16,Activo
+49,70,Infinix,Infinix Hot 11,Android,12.0,4,64,2023,IPS,1080x2400,4236,2025-07-16,Activo
+50,138,Huawei,Huawei Y6,Android,12.0,6,64,2020,LCD,720x1600,4175,2024-10-30,Activo
+51,47,Xiaomi,Xiaomi Redmi Note 11,Android,12.0,3,128,2023,AMOLED,720x1600,5314,2024-07-23,Activo
+52,113,Xiaomi,Xiaomi Redmi 9A,Android,12.0,3,128,2022,LCD,720x1280,5762,2024-11-24,Activo
+53,3,Xiaomi,Xiaomi Redmi 9A,Android,11.0,4,32,2023,AMOLED,720x1280,4915,2025-09-02,Activo
+54,57,Infinix,Infinix Hot 11,Android,10.0,2,32,2020,LCD,720x1600,5234,2025-07-28,Activo
+55,82,Infinix,Infinix Hot 11,Android,12.0,4,64,2020,AMOLED,1080x2400,4416,2024-08-10,Activo
+56,1,Motorola,Motorola Moto G22,Android,14.0,3,64,2021,IPS,1080x2400,5378,2025-01-04,Activo
+57,102,Samsung,Samsung Galaxy A04,Android,10.0,2,128,2021,AMOLED,720x1600,4800,2025-01-01,Activo
+58,147,Motorola,Motorola Moto G22,Android,11.0,6,64,2022,IPS,720x1600,4149,2024-10-09,Activo
+59,137,Xiaomi,Xiaomi Redmi 9A,Android,10.0,6,128,2021,IPS,720x1600,5483,2025-08-01,Activo
+60,92,Samsung,Samsung Galaxy A04,Android,11.0,4,32,2023,AMOLED,720x1600,5328,2024-09-11,Activo
+61,44,Huawei,Huawei Y6,Android,10.0,3,128,2023,LCD,1080x2400,4613,2025-04-26,Activo
+62,110,Tecno,Tecno Spark 8,Android,13.0,4,128,2024,AMOLED,720x1280,5500,2024-10-23,Activo
+63,23,Xiaomi,Xiaomi Redmi 10,Android,13.0,3,64,2020,AMOLED,1080x2400,5496,2025-05-10,Activo
+64,131,Xiaomi,Xiaomi Redmi Note 11,Android,14.0,4,32,2022,AMOLED,720x1280,4168,2024-03-13,Activo
+65,139,Realme,Realme C25,Android,14.0,4,128,2020,AMOLED,720x1600,4288,2024-03-08,Activo
+66,19,Samsung,Samsung Galaxy A23,Android,10.0,2,32,2023,LCD,720x1600,5899,2025-06-30,Activo
+67,63,Motorola,Motorola Moto G22,Android,12.0,4,64,2024,AMOLED,1080x2400,4956,2024-07-22,Activo
+68,141,Xiaomi,Xiaomi Redmi 10,Android,12.0,6,128,2023,IPS,720x1600,4610,2024-08-12,Activo
+69,77,Motorola,Motorola Moto E20,Android,13.0,3,32,2023,AMOLED,720x1280,5506,2024-04-02,Activo
+70,98,Xiaomi,Xiaomi Redmi 9A,Android,11.0,3,32,2020,AMOLED,1080x2400,4592,2025-05-13,Activo
+71,133,Motorola,Motorola Moto G32,Android,14.0,6,64,2023,LCD,1080x2400,4245,2025-07-29,Activo
+72,4,Motorola,Motorola Moto E20,Android,10.0,2,32,2020,IPS,720x1600,4851,2024-03-23,Activo
+73,112,Samsung,Samsung Galaxy A04,Android,11.0,2,32,2020,IPS,1080x2400,5657,2025-02-10,Activo
+74,84,Samsung,Samsung Galaxy A04,Android,11.0,6,128,2021,IPS,720x1600,4368,2024-11-20,Activo
+75,18,Xiaomi,Xiaomi Redmi Note 11,Android,12.0,6,32,2023,LCD,720x1280,4517,2025-01-31,Activo
+76,128,Samsung,Samsung Galaxy A13,Android,11.0,6,64,2024,IPS,720x1600,4435,2025-05-14,Activo
+77,71,Samsung,Samsung Galaxy A23,Android,10.0,4,32,2023,LCD,1080x2400,5796,2024-09-22,Activo
+78,125,Samsung,Samsung Galaxy A23,Android,11.0,6,64,2023,LCD,1080x2400,4472,2025-05-29,Activo
+79,54,Realme,Realme C35,Android,13.0,3,32,2020,IPS,720x1600,5068,2025-05-12,Activo
+80,91,Samsung,Samsung Galaxy A23,Android,10.0,4,64,2023,AMOLED,1080x2400,5338,2024-08-02,Activo

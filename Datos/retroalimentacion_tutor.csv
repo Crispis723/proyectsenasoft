@@ -1,0 +1,342 @@
+id_retroalimentacion,id_progreso,id_estudiante,id_desafio,fecha_retroalimentacion,tipo_retroalimentacion,mensaje,puntaje_prompt,aspectos_positivos,aspectos_mejorar,sugirio_pista,estudiante_acepto_pista,prompt_mejorado_despues,tiempo_respuesta_ms,util_para_estudiante
+1,74,141,5,2024-12-14,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,1,3,3,No,No,Sí,1100,No
+2,271,97,21,2025-02-28,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,1,0,5,Sí,Sí,No,983,No
+3,229,57,5,2024-06-02,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,8,3,0,Sí,Sí,Sí,373,No
+4,103,34,12,2025-08-15,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",1,1,4,Sí,N/A,No,1864,Parcialmente
+5,343,3,1,2024-11-29,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,5,5,1,Sí,N/A,No,1450,Sí
+6,162,77,1,2025-10-03,Precisión técnica,Excelente precisión técnica en tu prompt.,7,5,1,Sí,Sí,Sí,1732,Parcialmente
+7,171,41,5,2024-08-25,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,4,0,0,Sí,N/A,No,1430,Sí
+8,148,38,14,2024-10-07,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,8,1,2,No,No,Sí,1794,Parcialmente
+9,174,104,5,2025-09-06,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,1,1,1,Sí,Sí,Sí,372,Parcialmente
+10,393,7,14,2025-06-03,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,3,0,0,No,N/A,Sí,1325,Parcialmente
+11,442,103,17,2025-06-20,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,1,5,2,Sí,Sí,No,1642,Parcialmente
+12,321,73,1,2024-08-15,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,1,4,3,No,Sí,Sí,1566,Sí
+13,150,50,2,2024-09-09,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,3,0,0,Sí,N/A,Sí,1875,Parcialmente
+14,336,48,8,2024-07-13,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,1,5,3,Sí,No,Sí,1668,Parcialmente
+15,200,5,9,2025-04-17,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,8,2,2,Sí,No,No,279,Parcialmente
+16,366,143,6,2025-08-25,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,8,1,5,Sí,No,No,1006,No
+17,322,90,9,2024-09-06,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,5,2,5,No,N/A,Sí,1457,Parcialmente
+18,82,99,8,2025-10-04,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,2,1,3,Sí,Sí,Sí,1937,No
+19,448,36,20,2024-12-17,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,4,0,3,No,N/A,No,1050,No
+20,245,13,19,2024-11-14,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,6,5,3,Sí,N/A,No,1983,Sí
+21,105,85,21,2025-10-08,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,8,0,0,Sí,N/A,Sí,1968,Parcialmente
+22,445,80,10,2025-01-03,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,1,5,5,Sí,Sí,No,231,No
+23,47,120,14,2025-02-14,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,5,2,5,No,No,No,608,Sí
+24,263,53,9,2025-09-02,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,3,2,1,Sí,No,Sí,562,No
+25,137,135,19,2024-06-16,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,6,2,3,Sí,No,Sí,992,Sí
+26,9,20,19,2024-06-23,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,4,3,3,Sí,N/A,No,1813,Sí
+27,317,68,18,2025-02-01,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,3,2,4,Sí,Sí,No,1896,Sí
+28,364,20,19,2025-04-09,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,4,5,1,No,N/A,No,596,Parcialmente
+29,236,79,17,2024-11-20,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,5,0,4,No,N/A,Sí,620,Parcialmente
+30,122,73,23,2024-11-03,Precisión técnica,Excelente precisión técnica en tu prompt.,8,4,4,No,No,No,479,Sí
+31,226,89,6,2024-11-16,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,4,2,0,Sí,Sí,Sí,677,No
+32,6,78,23,2025-02-24,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,1,0,1,Sí,Sí,No,970,Sí
+33,15,6,24,2024-10-07,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,4,4,4,Sí,N/A,Sí,1736,Parcialmente
+34,14,140,4,2025-05-09,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,6,1,1,Sí,N/A,Sí,1022,No
+35,156,41,18,2024-09-23,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,8,2,0,Sí,N/A,Sí,1326,Parcialmente
+36,72,60,9,2025-01-18,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,8,5,5,No,N/A,No,1905,No
+37,81,57,12,2024-09-05,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,1,4,3,Sí,N/A,No,1232,Parcialmente
+38,137,135,19,2024-06-13,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,5,2,3,Sí,N/A,Sí,1673,Sí
+39,261,9,12,2024-06-04,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,8,1,5,Sí,No,Sí,1263,Parcialmente
+40,432,116,2,2025-04-11,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",7,1,0,No,N/A,No,1209,Parcialmente
+41,138,27,22,2025-04-17,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,3,0,1,No,N/A,Sí,1935,Parcialmente
+42,441,12,16,2025-05-26,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,4,3,4,No,No,Sí,1691,No
+43,57,88,23,2024-06-12,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,8,0,2,No,No,Sí,1475,No
+44,22,18,8,2025-06-19,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,1,4,4,No,Sí,No,1566,No
+45,166,69,10,2024-07-18,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,6,4,0,Sí,Sí,Sí,1326,No
+46,184,65,17,2025-01-04,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,6,3,2,No,No,Sí,291,No
+47,370,15,12,2024-10-24,Precisión técnica,Excelente precisión técnica en tu prompt.,1,1,1,Sí,Sí,Sí,321,No
+48,167,40,20,2025-06-19,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,6,2,4,No,N/A,Sí,987,Sí
+49,388,69,18,2025-10-17,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,9,4,1,No,No,Sí,1145,No
+50,293,150,13,2025-01-28,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,3,4,2,Sí,Sí,No,1350,Sí
+51,355,17,11,2024-10-22,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,8,4,5,Sí,No,Sí,930,Parcialmente
+52,362,24,1,2024-06-05,Precisión técnica,Excelente precisión técnica en tu prompt.,1,1,3,Sí,No,No,1039,Parcialmente
+53,302,38,22,2025-04-08,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,9,1,5,No,No,No,720,No
+54,58,76,16,2024-07-19,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,7,2,4,No,N/A,Sí,1912,Sí
+55,321,73,1,2024-08-15,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,3,1,0,No,N/A,No,1860,Sí
+56,29,100,8,2024-12-29,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,7,3,4,No,N/A,Sí,500,No
+57,428,24,12,2024-10-18,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",5,0,2,Sí,No,Sí,1011,No
+58,427,48,1,2024-09-20,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,5,3,1,No,N/A,No,1155,Sí
+59,358,29,23,2024-11-20,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,9,0,0,No,No,No,1500,Parcialmente
+60,264,102,16,2024-12-19,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,5,5,5,Sí,No,No,1972,No
+61,302,38,22,2025-04-09,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,8,4,2,No,N/A,Sí,762,Sí
+62,419,121,7,2025-04-21,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,6,2,2,No,Sí,No,977,Sí
+63,266,38,14,2025-06-04,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,9,1,5,No,Sí,No,308,Parcialmente
+64,43,64,16,2024-12-26,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,10,3,4,No,No,Sí,925,Parcialmente
+65,235,47,24,2025-05-30,Precisión técnica,Excelente precisión técnica en tu prompt.,2,1,4,No,Sí,Sí,800,No
+66,369,148,17,2024-07-10,Precisión técnica,Excelente precisión técnica en tu prompt.,3,3,3,Sí,No,No,836,Sí
+67,122,73,23,2024-11-03,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",9,2,2,No,N/A,No,1450,No
+68,3,108,16,2024-06-14,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,10,2,5,Sí,Sí,Sí,1074,Sí
+69,63,22,7,2025-07-25,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,1,4,0,Sí,No,No,1362,Parcialmente
+70,188,67,5,2025-06-29,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,1,1,4,No,No,Sí,589,Sí
+71,391,99,19,2025-08-08,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,10,1,2,Sí,Sí,No,1661,No
+72,114,31,14,2024-11-15,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",8,0,0,Sí,Sí,Sí,927,Sí
+73,334,102,22,2024-12-26,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,7,1,5,No,Sí,Sí,479,No
+74,89,129,5,2025-08-06,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,10,3,3,Sí,No,Sí,1864,No
+75,7,111,13,2025-09-20,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,6,2,0,Sí,No,No,1750,Parcialmente
+76,69,63,9,2024-12-16,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",6,4,5,Sí,Sí,Sí,311,No
+77,282,54,19,2025-05-03,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,9,4,1,No,N/A,Sí,761,Parcialmente
+78,263,53,9,2025-09-12,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,5,4,1,No,No,Sí,991,Sí
+79,428,24,12,2024-10-18,Precisión técnica,Excelente precisión técnica en tu prompt.,1,4,0,Sí,No,No,1051,Sí
+80,358,29,23,2024-11-20,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,8,4,2,No,N/A,No,1260,No
+81,203,133,4,2024-10-09,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,6,5,1,No,No,Sí,407,No
+82,24,30,12,2024-12-18,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,8,5,5,No,No,No,408,Parcialmente
+83,20,119,12,2024-06-28,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,5,3,5,Sí,No,No,1472,Sí
+84,118,26,2,2025-08-26,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,10,4,3,No,No,Sí,925,No
+85,40,100,4,2024-08-19,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,2,2,0,No,N/A,No,796,No
+86,429,111,12,2025-03-26,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,10,0,4,Sí,Sí,Sí,631,Sí
+87,319,75,22,2025-01-30,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,7,0,5,Sí,N/A,Sí,529,Parcialmente
+88,382,40,7,2025-08-03,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",10,4,2,No,Sí,Sí,1736,Sí
+89,157,71,2,2025-01-01,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,9,2,3,No,No,No,226,No
+90,437,26,21,2025-01-15,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,2,4,4,No,N/A,Sí,1980,Sí
+91,88,25,18,2025-09-24,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,4,2,5,No,No,No,1667,No
+92,229,57,5,2024-06-02,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,10,5,5,Sí,N/A,Sí,509,Sí
+93,383,130,2,2025-02-18,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,1,1,3,No,N/A,Sí,588,No
+94,93,2,14,2024-11-16,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",5,2,3,No,No,Sí,1624,No
+95,292,83,14,2025-03-03,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,10,5,5,Sí,Sí,Sí,894,Sí
+96,101,40,16,2024-10-18,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,1,3,0,Sí,No,Sí,1080,No
+97,42,147,2,2025-03-15,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,4,2,3,Sí,Sí,No,269,No
+98,307,50,12,2025-03-21,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,8,3,0,Sí,Sí,Sí,1613,Parcialmente
+99,297,100,13,2025-10-15,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,10,0,2,No,No,No,1083,Parcialmente
+100,229,57,5,2024-06-02,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",1,0,4,Sí,N/A,No,482,Parcialmente
+101,272,87,14,2025-03-31,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,7,4,3,No,Sí,No,1245,Sí
+102,120,32,2,2025-05-21,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,3,1,3,Sí,Sí,Sí,1178,Parcialmente
+103,11,142,9,2025-01-21,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,2,3,3,Sí,Sí,Sí,886,No
+104,309,67,21,2024-10-16,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,1,0,0,No,N/A,Sí,1290,Parcialmente
+105,100,27,9,2024-06-18,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,7,1,1,No,No,Sí,715,Parcialmente
+106,90,36,4,2025-02-11,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,10,4,3,Sí,N/A,No,559,No
+107,427,48,1,2024-09-16,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,6,5,4,Sí,No,Sí,1083,No
+108,290,98,3,2024-11-17,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,9,3,5,No,N/A,No,312,No
+109,128,8,4,2025-08-21,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,1,1,1,No,N/A,Sí,1310,No
+110,429,111,12,2025-03-11,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,3,0,3,No,N/A,Sí,290,Parcialmente
+111,42,147,2,2025-03-12,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,6,3,3,No,No,Sí,1326,Sí
+112,157,71,2,2025-01-01,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,6,5,2,Sí,No,No,593,Sí
+113,395,94,4,2024-06-23,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,5,0,0,Sí,Sí,Sí,1044,Sí
+114,383,130,2,2025-02-18,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",3,2,0,Sí,N/A,No,232,Sí
+115,339,83,10,2024-08-28,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,3,0,2,No,No,No,271,No
+116,253,39,8,2025-09-13,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,1,3,2,No,N/A,Sí,1725,No
+117,369,148,17,2024-07-12,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,8,2,1,Sí,No,Sí,792,No
+118,20,119,12,2024-06-29,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,3,1,5,No,Sí,No,1290,No
+119,232,69,10,2024-11-17,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",8,2,5,Sí,N/A,Sí,1721,No
+120,98,98,20,2025-05-19,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,7,5,3,No,N/A,Sí,423,Parcialmente
+121,194,99,2,2024-12-23,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,1,2,1,Sí,No,Sí,1813,Sí
+122,432,116,2,2025-04-05,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,5,2,1,Sí,N/A,Sí,1939,Sí
+123,157,71,2,2025-01-01,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,2,0,1,No,N/A,No,1232,Parcialmente
+124,206,74,7,2025-01-18,Precisión técnica,Excelente precisión técnica en tu prompt.,8,1,2,No,No,No,1719,Parcialmente
+125,155,139,10,2025-07-05,Precisión técnica,Excelente precisión técnica en tu prompt.,9,0,1,Sí,N/A,Sí,1054,No
+126,289,145,3,2025-05-05,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",9,1,5,No,Sí,Sí,705,No
+127,92,19,11,2025-06-21,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,4,4,4,No,Sí,Sí,1653,Parcialmente
+128,157,71,2,2025-01-01,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,8,1,3,Sí,No,No,1386,No
+129,254,33,5,2025-04-01,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",5,1,0,Sí,N/A,No,1655,No
+130,65,96,8,2024-12-13,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,1,3,5,No,Sí,Sí,1858,Sí
+131,267,17,4,2025-04-24,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,4,5,5,No,N/A,No,790,Parcialmente
+132,219,35,8,2025-05-05,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",4,2,4,Sí,N/A,Sí,1415,Parcialmente
+133,174,104,5,2025-09-06,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",6,1,2,Sí,No,No,1008,No
+134,422,2,2,2024-07-19,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,3,2,2,No,N/A,No,1345,Sí
+135,110,135,17,2025-10-12,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,7,1,4,Sí,N/A,Sí,1019,No
+136,155,139,10,2025-07-06,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,10,5,3,Sí,Sí,Sí,1520,Sí
+137,50,41,12,2024-09-14,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,2,1,1,Sí,N/A,Sí,1177,No
+138,346,52,19,2025-02-06,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,5,5,2,Sí,Sí,Sí,1277,Sí
+139,196,30,6,2025-03-06,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,2,1,4,Sí,N/A,No,1430,Parcialmente
+140,349,37,21,2025-06-14,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,8,4,5,No,No,Sí,845,Sí
+141,393,7,14,2025-06-10,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,2,4,1,No,N/A,Sí,1711,Sí
+142,273,88,11,2025-08-13,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,1,2,3,No,No,Sí,225,No
+143,424,96,5,2024-07-24,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,6,5,5,No,N/A,Sí,604,Parcialmente
+144,147,35,24,2024-07-09,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",10,0,2,Sí,No,No,1796,Parcialmente
+145,223,62,3,2025-04-06,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,6,0,4,No,Sí,No,1830,Parcialmente
+146,198,127,5,2024-09-28,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,7,3,1,No,Sí,Sí,1219,Sí
+147,280,31,14,2024-08-13,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,8,5,0,Sí,N/A,Sí,1304,Parcialmente
+148,194,99,2,2024-12-26,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,8,5,3,Sí,Sí,No,1589,Sí
+149,168,4,23,2024-12-11,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,10,2,0,No,N/A,Sí,1408,Sí
+150,296,53,10,2024-06-12,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,7,0,3,Sí,No,No,536,Parcialmente
+151,220,114,22,2024-12-24,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,5,1,2,No,Sí,No,547,Sí
+152,15,6,24,2024-09-24,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,6,1,4,No,N/A,Sí,1962,No
+153,255,125,17,2024-11-08,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,5,0,1,No,No,No,1034,No
+154,268,119,8,2024-06-24,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,5,3,5,Sí,N/A,Sí,586,No
+155,194,99,2,2024-12-16,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",3,1,5,No,Sí,No,1514,No
+156,183,120,6,2024-12-17,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,3,0,2,No,Sí,Sí,642,No
+157,438,70,19,2024-12-08,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,5,2,0,Sí,Sí,No,1919,No
+158,370,15,12,2024-10-24,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",4,2,4,No,Sí,Sí,1209,Parcialmente
+159,118,26,2,2025-08-16,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,8,0,0,Sí,No,No,1568,No
+160,447,91,13,2025-10-02,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",9,4,2,Sí,N/A,No,227,No
+161,333,16,23,2025-03-22,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,4,3,0,Sí,Sí,No,868,Parcialmente
+162,148,38,14,2024-10-07,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,6,5,3,No,Sí,Sí,519,No
+163,266,38,14,2025-06-12,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,5,2,0,Sí,No,Sí,1010,Parcialmente
+164,429,111,12,2025-03-24,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,4,4,2,No,No,No,1663,Sí
+165,191,12,24,2025-06-15,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,1,4,0,Sí,N/A,No,1316,No
+166,38,61,13,2024-10-27,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,3,4,0,Sí,No,Sí,985,Sí
+167,78,56,21,2024-08-01,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,1,5,3,Sí,Sí,Sí,1249,No
+168,273,88,11,2025-08-11,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,7,4,1,Sí,N/A,Sí,1069,No
+169,15,6,24,2024-10-07,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,2,3,5,No,N/A,No,848,Sí
+170,103,34,12,2025-08-16,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",3,0,1,No,No,Sí,1755,Parcialmente
+171,342,118,14,2024-07-10,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,5,1,5,Sí,N/A,Sí,978,No
+172,117,146,20,2024-10-09,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,2,4,2,Sí,N/A,Sí,661,Parcialmente
+173,223,62,3,2025-04-06,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,1,0,0,No,No,No,1833,Parcialmente
+174,222,115,14,2025-04-24,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,7,0,0,No,N/A,No,1784,Sí
+175,362,24,1,2024-06-10,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,7,1,1,No,Sí,No,1125,Parcialmente
+176,137,135,19,2024-06-14,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,9,2,4,Sí,No,No,638,No
+177,283,136,5,2025-04-10,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,8,5,5,Sí,Sí,No,1505,Sí
+178,210,34,13,2025-01-23,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,6,2,3,No,Sí,No,1164,Sí
+179,105,85,21,2025-10-08,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,9,3,3,Sí,N/A,No,1929,No
+180,77,55,4,2025-09-11,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,7,2,4,Sí,No,No,654,No
+181,198,127,5,2024-09-22,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,1,2,0,Sí,N/A,Sí,1919,No
+182,415,39,15,2025-08-31,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,5,3,5,No,Sí,Sí,1669,Parcialmente
+183,117,146,20,2024-10-08,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,7,3,1,Sí,No,Sí,1406,No
+184,33,94,21,2024-11-19,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,8,4,3,No,N/A,Sí,827,Sí
+185,321,73,1,2024-08-15,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,10,3,0,Sí,Sí,Sí,1637,No
+186,51,133,12,2025-08-29,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",3,2,5,No,No,Sí,1296,No
+187,396,9,2,2024-07-04,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,9,1,5,No,N/A,No,1450,Sí
+188,447,91,13,2025-10-02,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,1,1,3,Sí,N/A,No,1958,Parcialmente
+189,316,78,14,2024-06-16,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,10,4,0,Sí,N/A,No,1696,No
+190,242,110,22,2025-06-14,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,7,5,4,Sí,N/A,No,1552,Parcialmente
+191,346,52,19,2025-02-06,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,9,5,5,No,Sí,Sí,1849,Parcialmente
+192,417,51,11,2024-10-24,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,5,2,5,Sí,Sí,No,754,Sí
+193,62,7,17,2025-04-09,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,4,2,5,Sí,N/A,Sí,1998,No
+194,48,95,15,2024-06-15,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,7,5,4,Sí,No,Sí,425,No
+195,322,90,9,2024-09-09,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,3,1,2,Sí,Sí,Sí,773,Sí
+196,8,107,2,2025-05-25,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,4,4,3,Sí,Sí,No,424,Sí
+197,440,142,10,2024-07-13,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,8,1,4,No,No,Sí,1478,Sí
+198,38,61,13,2024-10-27,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,7,2,4,Sí,N/A,Sí,1553,Parcialmente
+199,295,66,19,2024-09-10,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,10,1,5,No,Sí,Sí,1436,Parcialmente
+200,349,37,21,2025-06-06,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",8,4,0,Sí,No,Sí,1805,No
+201,274,121,4,2025-05-28,Precisión técnica,Excelente precisión técnica en tu prompt.,2,3,5,Sí,No,Sí,1883,No
+202,57,88,23,2024-06-12,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,5,2,1,No,N/A,Sí,1880,Parcialmente
+203,113,48,11,2025-01-18,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,5,1,2,No,Sí,No,1023,Sí
+204,134,134,19,2025-06-20,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,2,3,2,Sí,Sí,No,367,Parcialmente
+205,113,48,11,2025-01-20,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,9,0,5,Sí,Sí,No,1728,Sí
+206,356,126,15,2025-06-29,Precisión técnica,Excelente precisión técnica en tu prompt.,8,5,0,Sí,Sí,No,1303,No
+207,398,43,10,2025-05-20,Corrección de estructura,La estructura es confusa. ¿Podrías reformularla de manera más ordenada?,3,1,5,Sí,No,No,533,No
+208,359,94,5,2024-11-24,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,10,5,3,Sí,N/A,Sí,661,No
+209,195,80,12,2024-07-19,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,5,2,2,Sí,Sí,Sí,1169,Sí
+210,448,36,20,2024-12-16,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,10,2,3,Sí,Sí,No,332,No
+211,245,13,19,2024-11-15,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,2,4,2,Sí,Sí,No,1446,No
+212,157,71,2,2025-01-01,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,7,3,5,Sí,No,No,820,Parcialmente
+213,56,90,20,2025-06-18,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,9,3,2,Sí,Sí,No,736,No
+214,249,50,3,2024-12-21,Precisión técnica,Excelente precisión técnica en tu prompt.,7,3,0,No,Sí,No,1738,No
+215,137,135,19,2024-06-16,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",6,4,4,Sí,No,Sí,1222,Sí
+216,329,103,14,2025-04-28,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,6,3,0,No,Sí,Sí,1581,No
+217,378,58,8,2025-02-23,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,10,4,2,Sí,No,Sí,830,No
+218,437,26,21,2025-01-15,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,6,4,5,Sí,No,No,759,Parcialmente
+219,355,17,11,2024-10-18,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,10,1,3,No,No,No,362,No
+220,403,128,10,2024-08-21,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,6,0,4,Sí,N/A,No,1645,Parcialmente
+221,401,68,14,2025-06-14,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,8,5,1,No,Sí,Sí,571,No
+222,403,128,10,2024-08-31,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,7,1,1,Sí,Sí,Sí,1789,Sí
+223,210,34,13,2025-01-22,Precisión técnica,Excelente precisión técnica en tu prompt.,10,3,4,Sí,No,No,932,Parcialmente
+224,189,45,9,2025-08-13,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,4,1,2,Sí,No,No,1741,Sí
+225,188,67,5,2025-06-29,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",4,1,4,No,No,Sí,972,Parcialmente
+226,207,145,2,2024-10-05,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",4,3,5,Sí,Sí,Sí,354,Sí
+227,244,128,13,2024-07-23,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,3,4,0,Sí,N/A,No,308,Sí
+228,49,147,23,2025-03-17,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,7,0,4,No,N/A,No,598,No
+229,16,138,3,2025-04-06,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,10,2,5,Sí,Sí,Sí,1411,Parcialmente
+230,311,52,14,2025-03-26,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,9,3,1,No,No,Sí,1128,Sí
+231,81,57,12,2024-09-05,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,8,5,0,No,N/A,No,211,Sí
+232,316,78,14,2024-06-20,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,5,3,0,No,N/A,No,281,No
+233,50,41,12,2024-09-21,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,8,5,5,Sí,Sí,Sí,1272,Sí
+234,26,114,18,2024-07-17,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,10,5,3,Sí,N/A,No,789,No
+235,355,17,11,2024-10-21,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,5,0,0,Sí,Sí,No,1380,Sí
+236,369,148,17,2024-07-15,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,2,4,4,No,N/A,Sí,317,No
+237,171,41,5,2024-08-26,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,7,5,4,No,N/A,No,1064,Sí
+238,422,2,2,2024-07-19,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,4,0,4,Sí,N/A,No,1622,Sí
+239,345,144,11,2024-09-27,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,8,1,2,Sí,No,No,948,Parcialmente
+240,358,29,23,2024-11-20,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",3,5,1,No,N/A,No,1302,Parcialmente
+241,272,87,14,2025-03-31,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",10,1,4,No,No,Sí,1822,No
+242,148,38,14,2024-10-07,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",8,2,5,No,No,Sí,551,Sí
+243,182,44,1,2024-11-11,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,7,1,0,Sí,No,No,1752,No
+244,125,121,5,2024-12-19,Precisión técnica,Excelente precisión técnica en tu prompt.,6,2,2,Sí,N/A,No,1212,No
+245,322,90,9,2024-09-21,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,2,2,0,No,No,Sí,1034,Sí
+246,317,68,18,2025-02-01,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,9,5,0,No,No,No,973,No
+247,397,111,2,2024-07-27,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,1,4,5,Sí,Sí,No,1645,Sí
+248,395,94,4,2024-06-24,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,5,2,0,No,Sí,Sí,1316,No
+249,53,54,9,2024-08-14,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,7,1,2,No,Sí,No,1800,Sí
+250,27,63,18,2025-05-16,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,2,1,3,Sí,N/A,No,247,Sí
+251,426,10,6,2024-07-26,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,8,0,4,No,Sí,No,1791,No
+252,128,8,4,2025-08-21,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",5,2,3,No,No,Sí,1638,No
+253,384,12,19,2024-08-01,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,10,0,4,Sí,N/A,Sí,741,Parcialmente
+254,359,94,5,2024-11-29,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,9,0,4,No,Sí,No,1243,No
+255,429,111,12,2025-03-15,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,8,1,2,No,Sí,Sí,1938,No
+256,113,48,11,2025-01-19,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,4,3,4,Sí,Sí,Sí,766,No
+257,239,97,21,2025-09-28,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",2,2,5,No,Sí,No,489,Sí
+258,40,100,4,2024-08-19,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,10,4,4,Sí,N/A,No,1313,Parcialmente
+259,400,6,6,2025-08-02,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,5,1,5,No,N/A,No,1513,Parcialmente
+260,151,16,12,2024-09-25,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,3,0,2,No,Sí,No,287,No
+261,385,9,3,2025-09-04,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,8,4,3,Sí,Sí,No,1632,Parcialmente
+262,88,25,18,2025-09-10,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,7,0,4,Sí,Sí,Sí,1421,No
+263,397,111,2,2024-08-04,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,1,5,2,No,Sí,No,1469,No
+264,192,3,18,2025-07-07,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,8,0,3,No,Sí,Sí,1921,Parcialmente
+265,364,20,19,2025-04-10,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,10,0,3,Sí,Sí,No,1445,No
+266,448,36,20,2024-12-16,Precisión técnica,Excelente precisión técnica en tu prompt.,5,4,3,No,No,Sí,519,Sí
+267,220,114,22,2024-12-20,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,10,4,1,Sí,No,Sí,1637,Parcialmente
+268,94,125,24,2025-05-05,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",4,3,5,No,N/A,No,1752,Sí
+269,430,120,12,2025-08-28,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,8,1,1,Sí,N/A,Sí,629,Sí
+270,16,138,3,2025-04-14,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,9,0,1,Sí,Sí,Sí,1621,No
+271,161,104,3,2025-02-21,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,8,0,0,Sí,Sí,No,1706,Sí
+272,391,99,19,2025-08-08,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,9,3,0,Sí,Sí,Sí,921,No
+273,346,52,19,2025-02-06,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",5,2,4,No,N/A,Sí,532,No
+274,387,124,2,2024-12-05,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,5,4,0,Sí,N/A,No,525,No
+275,63,22,7,2025-07-25,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",9,2,3,Sí,No,Sí,1074,Sí
+276,52,9,3,2025-03-18,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,7,4,3,No,N/A,Sí,1626,Parcialmente
+277,427,48,1,2024-09-19,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,7,3,3,Sí,No,Sí,1857,Sí
+278,290,98,3,2024-11-17,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,5,3,4,No,N/A,Sí,1982,Sí
+279,76,36,19,2025-08-25,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,8,0,2,No,No,Sí,950,Sí
+280,303,128,17,2025-04-16,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,2,0,4,No,No,No,360,Sí
+281,334,102,22,2024-12-25,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,10,1,5,No,N/A,No,839,Parcialmente
+282,367,98,18,2024-12-23,Precisión técnica,Tu terminología es imprecisa. ¿Puedes ser más técnico?,9,4,3,No,No,No,256,Parcialmente
+283,166,69,10,2024-07-18,Simplificación,Demasiadas instrucciones a la vez. ¿Puedes dividirlas?,6,1,3,Sí,No,No,606,Parcialmente
+284,238,86,15,2025-02-23,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,10,4,5,No,No,No,1903,Parcialmente
+285,341,81,20,2025-06-03,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,10,3,3,Sí,N/A,No,1794,Parcialmente
+286,292,83,14,2025-03-06,Refuerzo positivo,¡Excelente trabajo! Tu prompt es claro y específico.,8,5,1,Sí,N/A,No,1953,Parcialmente
+287,378,58,8,2025-03-03,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,5,1,3,No,Sí,No,1208,No
+288,391,99,19,2025-08-08,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,8,5,1,Sí,Sí,No,1423,Sí
+289,77,55,4,2025-09-14,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,8,1,3,Sí,No,Sí,1661,Sí
+290,250,34,8,2025-02-22,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,8,5,4,No,No,No,778,Parcialmente
+291,268,119,8,2024-06-23,Ampliación de contexto,Proporciona más información de fondo para que la IA entienda mejor.,5,4,3,No,N/A,Sí,1179,Sí
+292,187,84,23,2025-10-01,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",4,5,3,Sí,N/A,No,1246,Sí
+293,283,136,5,2025-04-10,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",1,4,1,Sí,No,Sí,712,No
+294,360,107,11,2024-08-25,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,1,3,1,No,N/A,Sí,423,No
+295,357,147,23,2024-10-05,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,5,4,1,Sí,N/A,Sí,1510,No
+296,22,18,8,2025-06-13,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",10,1,5,No,Sí,No,1838,Parcialmente
+297,373,61,1,2025-05-01,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",5,2,3,No,N/A,Sí,1475,Sí
+298,262,84,9,2025-06-09,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",5,3,0,Sí,No,No,598,Sí
+299,361,17,18,2024-09-08,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",9,5,3,No,N/A,Sí,1169,Parcialmente
+300,21,145,22,2025-07-16,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,4,1,5,Sí,Sí,No,1243,No
+301,396,9,2,2024-07-01,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,5,5,3,Sí,N/A,No,1531,No
+302,15,6,24,2024-09-19,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,1,5,1,Sí,N/A,Sí,834,No
+303,441,12,16,2025-05-30,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,7,0,4,No,No,Sí,1049,Parcialmente
+304,221,93,4,2025-01-10,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",9,0,2,Sí,Sí,No,1216,Parcialmente
+305,30,133,9,2025-05-24,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,1,0,0,No,No,No,614,Sí
+306,196,30,6,2025-03-05,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,10,2,2,No,No,No,965,Parcialmente
+307,197,121,16,2025-09-29,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,5,5,1,No,Sí,No,1729,No
+308,131,4,10,2025-03-29,Precisión técnica,La precisión es clave. Revisa los términos técnicos utilizados.,2,5,2,No,Sí,Sí,987,Sí
+309,207,145,2,2024-10-13,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,8,0,4,No,N/A,Sí,652,Parcialmente
+310,322,90,9,2024-09-03,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,10,4,1,No,No,Sí,786,No
+311,47,120,14,2025-03-09,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,5,0,4,Sí,Sí,Sí,826,Parcialmente
+312,449,9,13,2024-12-30,Ampliación de contexto,Considera agregar detalles sobre el público objetivo o el propósito.,4,1,3,Sí,Sí,Sí,514,No
+313,333,16,23,2025-03-22,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,8,2,1,No,Sí,Sí,998,Parcialmente
+314,42,147,2,2025-03-16,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",2,5,3,No,No,No,337,Sí
+315,125,121,5,2024-12-19,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,10,0,1,No,Sí,No,661,Sí
+316,107,15,7,2025-05-04,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,9,0,5,Sí,No,Sí,1796,Sí
+317,282,54,19,2025-05-06,Refuerzo positivo,"Perfecto, tu instrucción tiene todos los elementos necesarios.",3,4,1,Sí,No,No,210,Sí
+318,398,43,10,2025-05-19,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,3,4,0,Sí,Sí,No,1066,Sí
+319,14,140,4,2025-05-01,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,3,2,4,No,No,No,799,Sí
+320,441,12,16,2025-06-03,Corrección de estructura,Tu prompt necesita una introducción más clara del contexto.,2,5,1,Sí,No,Sí,1045,Parcialmente
+321,18,67,4,2025-02-02,Ampliación de contexto,El contexto es muy limitado. ¿Qué información adicional sería útil?,1,2,5,Sí,No,Sí,1830,Parcialmente
+322,2,9,4,2024-06-28,Refuerzo positivo,"Muy bien, estás aplicando correctamente los principios aprendidos.",4,5,3,No,N/A,Sí,1969,No
+323,258,50,22,2025-07-24,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,1,0,5,Sí,Sí,No,384,No
+324,251,80,5,2024-09-12,Simplificación,Menos es más. Intenta una versión más simple de tu prompt.,10,5,2,Sí,N/A,Sí,744,Parcialmente
+325,47,120,14,2025-02-21,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,7,1,0,Sí,N/A,No,1972,No
+326,76,36,19,2025-09-02,Precisión técnica,Usa términos más específicos para obtener mejores resultados.,3,2,1,No,N/A,Sí,441,Parcialmente
+327,398,43,10,2025-05-09,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,3,3,1,No,No,No,1317,No
+328,296,53,10,2024-06-12,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,3,5,5,No,N/A,Sí,724,Parcialmente
+329,340,27,7,2025-09-22,Sugerencia de mejora,"Tu prompt está bien, pero podrías agregar más contexto para obtener mejores resultados.",5,4,3,No,Sí,Sí,299,Sí
+330,102,43,8,2024-06-22,Simplificación,La solicitud es confusa por su complejidad. Hazla más directa.,3,1,2,No,N/A,No,1612,Parcialmente
+331,295,66,19,2024-09-11,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,8,2,4,No,N/A,No,1743,Sí
+332,356,126,15,2025-06-29,Corrección de estructura,Intenta reorganizar tu instrucción para mayor claridad.,3,4,3,Sí,Sí,Sí,1229,Sí
+333,7,111,13,2025-09-20,Sugerencia de mejora,¿Has pensado en especificar el formato de respuesta que necesitas?,2,3,3,No,No,Sí,813,No
+334,365,11,2,2024-07-29,Refuerzo positivo,¡Felicitaciones! Has mejorado significativamente tu técnica.,9,3,0,No,N/A,Sí,578,Parcialmente
+335,287,74,1,2024-10-14,Precisión técnica,Excelente precisión técnica en tu prompt.,8,5,3,No,Sí,Sí,1635,Sí
+336,78,56,21,2024-08-01,Ampliación de contexto,¿Puedes ampliar el contexto de tu solicitud?,3,1,1,Sí,No,No,1347,Sí
+337,303,128,17,2025-04-03,Sugerencia de mejora,Considera dividir tu solicitud en pasos más pequeños y claros.,4,0,1,Sí,No,Sí,1858,Parcialmente
+338,43,64,16,2024-12-26,Corrección de estructura,Recuerda seguir la estructura: contexto + tarea + formato esperado.,6,3,3,Sí,N/A,Sí,486,No
+339,272,87,14,2025-03-31,Simplificación,Tu prompt es muy complejo. Intenta simplificarlo.,9,2,1,Sí,Sí,No,241,Sí
+340,35,100,5,2025-10-02,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,8,1,2,No,No,No,1514,Parcialmente
+341,293,150,13,2025-01-28,Sugerencia de mejora,Intenta ser más específico en tu instrucción. ¿Qué resultado exacto esperas?,9,5,0,Sí,N/A,No,1607,Parcialmente

@@ -1,0 +1,151 @@
+id_estudiante,id_institucion,documento_identidad,tipo_documento,nombre_completo,fecha_nacimiento,edad,genero,grado_escolar,email,telefono,departamento,ciudad,zona,estrato,direccion,tiene_computador,tiene_internet_casa,plan_datos,fecha_registro,estado
+1,23,14.585.3011,TI,Andrea Díaz Díaz,2009-07-26,16,F,11°,andreadíaz@hotmail.com,+57 351 106 3586,Meta,Acacías,Urbana,5,Avenida 110 # 11-31 Apto 403,No,Sí,Prepago,2025-05-23,Activo
+2,37,49.844.7863,TI,Javier Ramos Cruz,2012-10-22,13,M,8°,javier.ramos@yahoo.com,+57 303 161 7645,Huila,Pitalito,Urbana,2,Avenida 3 # 52-29 Apto 459,No,No,Prepago,2024-03-16,Activo
+3,20,67.292.4671,TI,Jorge Muñoz Romero,2010-07-05,15,M,10°,jorgemuñoz@gmail.com,+57 305 987 2613,Valle del Cauca,Jamundí,Urbana,2,Avenida 47 # 6-14,No,Sí,Sin plan,2025-04-08,Activo
+4,28,52.488.0718,TI,Miguel Vargas García,2007-10-25,18,M,9°,mvargas@hotmail.com,+57 303 430 7356,Bolívar,Magangué,Rural,1,Transversal 94 # 39-30,No,Sí,Sin plan,2025-07-24,Activo
+5,34,8.069.0216,TI,Mónica Silva Castillo,2012-10-23,13,F,7°,mónica.silva@hotmail.com,+57 313 664 5664,Magdalena,Fundación,Urbana,1,Calle 73 # 95-77 Apto 123,Sí,No,Prepago,2025-09-20,Activo
+6,21,38.236.2137,CC,Diana Díaz Cruz,2009-03-29,16,F,10°,dianadíaz@gmail.com,+57 312 351 9000,Caldas,Villamaría,Rural,2,Carrera 21 # 64-79,No,No,Prepago,2024-05-03,Activo
+7,49,6.889.5183,TI,Camilo Silva Álvarez,2007-10-18,18,M,7°,camilo37@gmail.com,+57 321 664 4108,Cundinamarca,Soacha,Urbana,1,Diagonal 84 # 92-21,No,No,Prepago,2024-02-02,Activo
+8,19,77.046.7465,CC,Diego Ruiz Martínez,2010-02-25,15,M,8°,diegoruiz@gmail.com,+57 303 871 5961,Cauca,Santander de Quilichao,Rural,1,Transversal 22 # 62-29 Apto 113,Sí,Sí,Prepago,2024-07-18,Activo
+9,28,8.825.4089,TI,Paula Silva Gutiérrez,2008-07-14,17,F,11°,paulasilva@outlook.com,+57 360 582 5350,Bolívar,Magangué,Rural,1,Avenida 104 # 49-63 Apto 563,No,No,Prepago,2024-03-16,Activo
+10,24,37.459.7314,CC,Carlos Mendoza Jiménez,2009-05-09,16,M,9°,cmendoza@gmail.com,+57 301 994 1403,Valle del Cauca,Cartago,Urbana,2,Avenida 106 # 52-18,Sí,Sí,Sin plan,2025-04-05,Activo
+11,48,19.747.3247,CC,David Pérez Mendoza,2012-02-07,13,M,7°,david64@gmail.com,+57 351 609 6038,Norte de Santander,Ocaña,Rural,2,Avenida 22 # 95-13,No,No,Prepago,2025-09-27,Inactivo
+12,31,30.632.4496,TI,Marcela Medina González,2008-12-01,16,F,10°,marcela25@gmail.com,+57 302 685 7380,Huila,Garzón,Rural,1,Diagonal 119 # 75-85 Apto 118,No,Sí,Sin plan,2024-03-05,Activo
+13,3,2.382.0299,TI,Daniela Morales Muñoz,2011-12-19,13,F,6°,dmorales@gmail.com,+57 301 176 1770,Risaralda,Santa Rosa de Cabal,Urbana,2,Carrera 123 # 78-32 Apto 437,No,Sí,Sin plan,2025-05-19,Activo
+14,25,35.945.9141,TI,Óscar Mendoza Morales,2011-03-05,14,M,6°,óscarmendoza@yahoo.com,+57 317 241 1092,Valle del Cauca,Palmira,Urbana,2,Avenida 20 # 95-9,No,No,Sin plan,2025-05-23,Activo
+15,8,91.697.0150,TI,Santiago Álvarez Jiménez,2006-12-17,18,M,7°,santiago.álvarez@hotmail.com,+57 370 935 5040,Córdoba,Montelíbano,Rural,2,Avenida 134 # 48-86 Apto 482,No,Sí,Sin plan,2024-10-05,Activo
+16,11,65.548.1790,TI,Camilo Silva López,2008-07-11,17,M,6°,camilo38@yahoo.com,+57 371 285 2260,Cundinamarca,Chía,Urbana,3,Diagonal 81 # 29-7,Sí,No,Prepago,2025-09-15,Activo
+17,11,11.525.9214,TI,Óscar Rojas Ramírez,2009-09-25,16,M,9°,óscar88@gmail.com,+57 300 707 9692,Cundinamarca,Chía,Urbana,3,Transversal 124 # 25-35 Apto 317,No,Sí,Prepago,2025-05-09,Activo
+18,25,54.512.4752,CC,Juliana Ramírez Castro,2006-12-23,18,F,11°,juliana.ramírez@outlook.com,+57 320 282 5797,Valle del Cauca,Palmira,Urbana,3,Diagonal 121 # 18-48 Apto 256,Sí,No,Sin plan,2025-02-23,Activo
+19,10,5.948.1523,TI,Sofía Pérez Mendoza,2010-02-06,15,F,9°,sofía.pérez@outlook.com,+57 370 855 2983,Tolima,Mariquita,Urbana,5,Transversal 18 # 29-74,No,No,Prepago,2024-11-05,Activo
+20,15,46.549.4265,TI,Laura López Martínez,2010-08-31,15,F,11°,lauralópez@hotmail.com,+57 306 908 7978,Caldas,La Dorada,Urbana,3,Calle 16 # 83-89 Apto 387,No,Sí,Sin plan,2025-08-04,Activo
+21,7,6.051.1248,TI,Laura Ramos Álvarez,2012-04-11,13,F,11°,laura72@yahoo.com,+57 370 991 2371,Córdoba,Sahagún,Rural,2,Avenida 53 # 29-34 Apto 105,No,No,Sin plan,2025-05-07,Activo
+22,36,38.985.2978,TI,Jennifer Muñoz Cruz,2009-03-19,16,F,9°,jmuñoz@gmail.com,+57 303 785 7412,Huila,Campoalegre,Urbana,2,Carrera 108 # 51-57,No,No,Pospago,2024-04-03,Activo
+23,22,1.040.376.341,CC,Daniela Ramos Martínez,2008-06-15,17,F,7°,daniela30@gmail.com,+57 371 969 5009,Nariño,Tumaco,Rural,2,Transversal 11 # 31-51 Apto 531,No,No,Sin plan,2024-10-26,Activo
+24,40,17.722.1210,TI,Santiago Ramírez Sánchez,2010-09-20,15,M,11°,santiago43@yahoo.com,+57 321 853 2402,Meta,Granada,Rural,1,Transversal 53 # 2-10 Apto 129,Sí,No,Pospago,2024-09-19,Activo
+25,27,8.894.6960,TI,Catalina Mendoza Torres,2008-03-14,17,F,11°,cmendoza@outlook.com,+57 351 821 3711,Antioquia,Rionegro,Urbana,1,Carrera 14 # 41-82,No,No,Prepago,2025-04-11,Activo
+26,13,42.469.1635,TI,Pablo Pérez Silva,2010-09-01,15,M,6°,ppérez@hotmail.com,+57 304 129 8038,Caldas,Chinchiná,Urbana,2,Transversal 23 # 92-20 Apto 311,No,Sí,Sin plan,2025-02-15,Inactivo
+27,40,1.019.754.336,TI,Ricardo Jiménez Sánchez,2010-07-03,15,M,7°,ricardo12@gmail.com,+57 304 111 2584,Meta,Granada,Rural,1,Transversal 114 # 72-8,No,No,Sin plan,2025-07-02,Activo
+28,17,38.227.9811,TI,Manuel Pérez Torres,2010-07-26,15,M,9°,mpérez@hotmail.com,+57 316 859 5637,Cauca,Patía,Urbana,3,Diagonal 25 # 49-28 Apto 281,No,No,Prepago,2024-11-27,Activo
+29,37,54.590.4659,TI,David Morales Pérez,2010-04-16,15,M,11°,davidmorales@outlook.com,+57 360 506 7838,Huila,Pitalito,Urbana,1,Transversal 125 # 25-28,Sí,Sí,Pospago,2024-07-15,Activo
+30,49,70.031.6287,TI,Sebastián Medina Medina,2012-03-31,13,M,6°,sebastiánmedina@yahoo.com,+57 370 618 4108,Cundinamarca,Soacha,Urbana,5,Diagonal 71 # 9-33 Apto 560,No,Sí,Prepago,2024-07-24,Activo
+31,2,40.413.7017,CC,Jorge Ramos Silva,2011-11-17,13,M,6°,jorgeramos@outlook.com,+57 371 318 4751,Quindío,Armenia,Urbana,2,Carrera 61 # 11-29,Sí,No,Prepago,2024-05-03,Activo
+32,25,87.780.2691,CC,Carlos Gutiérrez Ortiz,2009-05-08,16,M,8°,carlosgutiérrez@yahoo.com,+57 351 897 6235,Valle del Cauca,Palmira,Urbana,1,Transversal 38 # 28-12 Apto 233,Sí,No,Pospago,2024-06-28,Inactivo
+33,4,17.044.7506,CC,Miguel Rojas López,2011-07-20,14,M,6°,miguel20@outlook.com,+57 313 409 2819,Boyacá,Paipa,Urbana,1,Avenida 31 # 48-39,No,Sí,Pospago,2025-09-07,Activo
+34,3,54.946.3465,TI,Iván Vargas Vargas,2007-03-19,18,M,8°,ivargas@gmail.com,+57 316 716 4880,Risaralda,Santa Rosa de Cabal,Urbana,4,Avenida 10 # 50-73 Apto 153,Sí,No,Prepago,2025-03-18,Activo
+35,47,77.362.6722,TI,Javier Pérez Silva,2010-09-15,15,M,11°,javier.pérez@hotmail.com,+57 303 997 6303,Sucre,Corozal,Urbana,2,Transversal 55 # 65-89 Apto 540,No,Sí,Pospago,2025-01-07,Activo
+36,26,72.973.7173,CC,Santiago Castillo Moreno,2011-05-22,14,M,8°,scastillo@hotmail.com,+57 360 337 5225,Córdoba,Cereté,Rural,1,Diagonal 65 # 49-34,Sí,Sí,Prepago,2025-06-11,Activo
+37,10,81.369.5004,CC,Cristian Rojas López,2008-02-01,17,M,6°,cristianrojas@outlook.com,+57 371 115 6932,Tolima,Mariquita,Urbana,4,Carrera 54 # 46-28,No,Sí,Pospago,2025-03-13,Inactivo
+38,46,28.875.2033,CC,María Rojas Romero,2011-05-24,14,F,11°,maríarojas@outlook.com,+57 312 196 9305,Córdoba,Lorica,Rural,1,Transversal 28 # 30-37 Apto 596,No,No,Prepago,2024-10-02,Activo
+39,10,96.388.2738,TI,Natalia Muñoz González,2009-09-05,16,F,10°,nmuñoz@gmail.com,+57 305 546 7322,Tolima,Mariquita,Urbana,3,Avenida 144 # 1-2 Apto 312,Sí,No,Sin plan,2025-06-08,Activo
+40,24,5.959.3457,TI,Catalina Cruz Moreno,2010-04-25,15,F,7°,catalina.cruz@outlook.com,+57 318 296 4706,Valle del Cauca,Cartago,Urbana,1,Calle 46 # 51-41 Apto 450,Sí,No,Pospago,2025-08-27,Activo
+41,11,84.616.2176,TI,Laura Sánchez Hernández,2011-11-08,13,F,9°,laura.sánchez@outlook.com,+57 301 642 3984,Cundinamarca,Chía,Urbana,4,Diagonal 49 # 67-74 Apto 394,No,No,Sin plan,2024-11-23,Activo
+42,6,10.416.0728,TI,Andrea Mendoza Muñoz,2011-03-03,14,F,7°,amendoza@gmail.com,+57 370 488 7695,Risaralda,La Virginia,Urbana,2,Avenida 81 # 35-63,No,No,Sin plan,2024-04-10,Activo
+43,25,91.247.3616,CC,Juliana Rodríguez Morales,2009-01-22,16,F,6°,juliana.rodríguez@gmail.com,+57 320 510 5354,Valle del Cauca,Palmira,Urbana,3,Avenida 142 # 92-60,No,No,Prepago,2025-05-03,Activo
+44,41,57.540.5367,TI,Catalina González Silva,2010-12-22,14,F,9°,cgonzález@outlook.com,+57 361 249 7571,Santander,Bucaramanga,Urbana,1,Diagonal 54 # 44-89 Apto 251,No,No,Pospago,2024-10-13,Activo
+45,4,43.085.1999,TI,Sofía Torres Cruz,2012-07-20,13,F,10°,sofía38@hotmail.com,+57 371 674 6240,Boyacá,Paipa,Urbana,1,Diagonal 119 # 50-75 Apto 336,No,No,Pospago,2024-05-18,Activo
+46,32,1.034.271.347,CC,Sandra Gómez Ramírez,2008-11-08,16,F,10°,sandra.gómez@gmail.com,+57 320 133 4267,Boyacá,Chiquinquirá,Urbana,3,Calle 139 # 48-32 Apto 583,No,No,Sin plan,2024-07-18,Activo
+47,45,25.002.5667,CC,Édgar Ramos Silva,2007-11-24,17,M,8°,édgarramos@yahoo.com,+57 371 228 6460,Norte de Santander,Pamplona,Rural,2,Avenida 78 # 24-76,No,No,Pospago,2024-05-06,Inactivo
+48,29,99.295.3598,CC,Carlos González Rodríguez,2008-06-11,17,M,9°,carlos.gonzález@yahoo.com,+57 304 366 1955,Norte de Santander,Los Patios,Rural,2,Calle 147 # 11-47 Apto 267,No,No,Sin plan,2024-06-23,Activo
+49,41,5.979.0617,TI,Alejandro Morales Álvarez,2010-10-21,15,M,9°,amorales@outlook.com,+57 310 612 7833,Santander,Bucaramanga,Urbana,4,Carrera 8 # 69-81 Apto 549,Sí,Sí,Pospago,2024-10-25,Activo
+50,46,66.082.6595,TI,Carolina García Muñoz,2011-07-23,14,F,8°,carolina.garcía@gmail.com,+57 350 425 5686,Córdoba,Lorica,Rural,2,Transversal 121 # 33-29 Apto 338,No,Sí,Sin plan,2025-01-20,Activo
+51,17,73.569.7816,CC,Édgar Ortiz Ruiz,2009-07-19,16,M,8°,éortiz@yahoo.com,+57 310 385 9388,Cauca,Patía,Urbana,4,Transversal 99 # 84-69,No,Sí,Prepago,2024-08-02,Activo
+52,16,25.449.9389,TI,Daniel Castro Díaz,2010-09-16,15,M,8°,danielcastro@gmail.com,+57 310 397 2786,Huila,Pitalito,Urbana,3,Calle 121 # 70-5 Apto 133,Sí,No,Sin plan,2025-01-17,Activo
+53,6,85.898.0856,CC,Paula Castro Ramírez,2010-07-03,15,F,6°,paula.castro@yahoo.com,+57 370 653 7344,Risaralda,La Virginia,Urbana,5,Avenida 73 # 41-39 Apto 299,Sí,No,Sin plan,2024-08-25,Activo
+54,7,19.047.0367,TI,Valentina Hernández Vargas,2010-12-10,14,F,6°,vhernández@yahoo.com,+57 361 770 7206,Córdoba,Sahagún,Rural,1,Transversal 117 # 50-98,No,No,Sin plan,2024-10-16,Activo
+55,44,54.244.2676,TI,Santiago Medina Rodríguez,2012-07-25,13,M,9°,santiago89@gmail.com,+57 361 630 9468,Norte de Santander,Los Patios,Urbana,3,Calle 97 # 50-63 Apto 357,No,No,Pospago,2025-08-13,Activo
+56,23,1.851.4917,TI,Manuel Torres Álvarez,2008-05-06,17,M,7°,manueltorres@yahoo.com,+57 313 456 8286,Meta,Acacías,Urbana,3,Carrera 48 # 45-9,No,Sí,Sin plan,2025-01-27,Activo
+57,38,24.501.2901,TI,Édgar Gutiérrez Medina,2011-01-13,14,M,9°,égutiérrez@gmail.com,+57 370 801 3806,Sucre,Sampués,Urbana,4,Transversal 83 # 37-5 Apto 103,No,No,Sin plan,2024-03-28,Activo
+58,29,83.205.1212,TI,Daniel Ortiz Gutiérrez,2012-03-12,13,M,7°,daniel71@outlook.com,+57 300 560 8962,Norte de Santander,Los Patios,Rural,1,Carrera 120 # 2-47,No,Sí,Pospago,2025-06-23,Activo
+59,29,46.930.1278,TI,David Romero Sánchez,2011-07-07,14,M,9°,david.romero@hotmail.com,+57 318 130 1081,Norte de Santander,Los Patios,Rural,1,Transversal 108 # 88-68,Sí,Sí,Pospago,2025-03-09,Activo
+60,12,46.162.6248,CC,Mónica Ramos Rodríguez,2010-04-30,15,F,8°,mramos@gmail.com,+57 305 196 8982,Antioquia,Bello,Rural,2,Avenida 68 # 16-41 Apto 242,No,No,Pospago,2024-04-30,Inactivo
+61,35,67.254.4358,TI,Luis Álvarez Pérez,2011-03-28,14,M,10°,luis75@hotmail.com,+57 305 321 7318,Norte de Santander,Villa del Rosario,Rural,1,Transversal 150 # 18-36,No,Sí,Sin plan,2024-12-28,Activo
+62,18,1.003.795.825,CC,Daniela Mendoza Castillo,2009-12-03,15,F,8°,danielamendoza@gmail.com,+57 360 622 3667,Huila,Garzón,Urbana,3,Calle 128 # 39-33 Apto 371,No,No,Pospago,2025-04-11,Activo
+63,6,73.398.1764,CC,Sara Mendoza Silva,2009-11-20,15,F,11°,sara12@gmail.com,+57 300 195 3192,Risaralda,La Virginia,Urbana,2,Calle 21 # 52-39,Sí,Sí,Sin plan,2024-05-14,Activo
+64,35,34.567.3163,TI,María Torres Sánchez,2012-04-19,13,F,6°,maríatorres@gmail.com,+57 313 184 6021,Norte de Santander,Villa del Rosario,Rural,1,Calle 20 # 62-6 Apto 320,No,No,Pospago,2025-04-30,Activo
+65,42,61.158.3039,TI,Catalina Morales Castillo,2011-03-13,14,F,11°,catalina.morales@hotmail.com,+57 360 594 2933,Quindío,Armenia,Rural,1,Carrera 65 # 53-69 Apto 197,No,Sí,Sin plan,2025-09-06,Activo
+66,13,26.808.6720,CC,Valentina Gutiérrez Torres,2012-02-05,13,F,10°,vgutiérrez@hotmail.com,+57 304 895 6567,Caldas,Chinchiná,Urbana,2,Calle 8 # 14-30,No,No,Prepago,2024-05-03,Activo
+67,7,1.049.934.719,CC,Alejandra Castillo Romero,2007-03-24,18,F,11°,alejandra27@gmail.com,+57 303 209 8283,Córdoba,Sahagún,Rural,2,Calle 65 # 29-64 Apto 252,No,No,Prepago,2024-06-16,Activo
+68,50,73.136.6698,TI,Jorge Vargas Vargas,2011-08-23,14,M,10°,jorgevargas@outlook.com,+57 305 799 9694,Santander,Floridablanca,Rural,1,Calle 26 # 60-73 Apto 365,No,No,Sin plan,2024-11-25,Activo
+69,38,42.240.2717,TI,Natalia García Mendoza,2011-02-25,14,F,9°,natalia.garcía@outlook.com,+57 351 731 2170,Sucre,Sampués,Urbana,2,Avenida 44 # 33-34 Apto 353,No,Sí,Sin plan,2024-07-18,Activo
+70,3,99.125.8665,CC,Sara Ramírez Díaz,2010-02-03,15,F,10°,sramírez@hotmail.com,+57 301 763 9810,Risaralda,Santa Rosa de Cabal,Urbana,4,Transversal 33 # 56-42,Sí,No,Prepago,2024-03-08,Activo
+71,2,43.067.0434,TI,Mauricio Mendoza Mendoza,2012-05-01,13,M,7°,mauricio45@outlook.com,+57 351 912 9433,Quindío,Armenia,Urbana,1,Avenida 18 # 73-58 Apto 454,No,Sí,Sin plan,2024-09-04,Inactivo
+72,7,70.620.3379,CC,Santiago Ruiz Rodríguez,2009-03-03,16,M,8°,santiago.ruiz@yahoo.com,+57 312 356 6188,Córdoba,Sahagún,Rural,1,Avenida 33 # 83-4 Apto 484,Sí,Sí,Sin plan,2025-04-20,Activo
+73,38,37.801.7913,CC,Paola Díaz Pérez,2009-01-17,16,F,7°,paoladíaz@outlook.com,+57 360 560 8447,Sucre,Sampués,Urbana,2,Avenida 81 # 45-7,No,Sí,Prepago,2025-06-02,Activo
+74,23,71.635.7604,CC,Miguel Hernández Martínez,2008-03-30,17,M,7°,miguel.hernández@hotmail.com,+57 350 229 9248,Meta,Acacías,Urbana,4,Transversal 91 # 26-65,Sí,No,Pospago,2025-09-08,Activo
+75,26,26.628.4036,TI,Valentina Romero Ortiz,2009-04-22,16,F,8°,valentina.romero@hotmail.com,+57 361 100 5288,Córdoba,Cereté,Rural,1,Transversal 91 # 7-65 Apto 377,No,Sí,Pospago,2024-12-09,Activo
+76,23,62.511.4942,CC,Juliana Mendoza Mendoza,2010-04-02,15,F,6°,jmendoza@gmail.com,+57 361 994 8056,Meta,Acacías,Urbana,3,Diagonal 120 # 3-70,No,No,Sin plan,2025-03-01,Activo
+77,38,79.161.4462,TI,Andrés Silva Morales,2008-09-25,17,M,8°,asilva@gmail.com,+57 351 544 7446,Sucre,Sampués,Urbana,3,Carrera 135 # 27-66 Apto 530,No,No,Prepago,2024-08-24,Activo
+78,36,87.761.7099,CC,Paola Castro Martínez,2009-12-07,15,F,6°,paola.castro@outlook.com,+57 370 490 3531,Huila,Campoalegre,Urbana,4,Diagonal 62 # 27-15,Sí,No,Pospago,2024-07-14,Activo
+79,47,43.962.1019,TI,Diana Pérez Gutiérrez,2007-03-20,18,F,7°,diana43@outlook.com,+57 300 321 4251,Sucre,Corozal,Urbana,2,Calle 126 # 25-33,No,Sí,Prepago,2024-02-13,Activo
+80,12,14.214.1701,TI,Sebastián Medina Díaz,2007-04-15,18,M,6°,smedina@yahoo.com,+57 317 389 1725,Antioquia,Bello,Rural,2,Transversal 91 # 11-17 Apto 462,No,No,Prepago,2024-05-26,Activo
+81,18,68.769.3279,TI,Manuel Martínez Medina,2011-11-21,13,M,10°,manuel68@gmail.com,+57 361 754 7497,Huila,Garzón,Urbana,1,Calle 87 # 7-5 Apto 181,No,Sí,Sin plan,2025-04-14,Activo
+82,48,44.307.1299,TI,Jorge Morales Romero,2008-01-18,17,M,9°,jorge21@yahoo.com,+57 361 925 9475,Norte de Santander,Ocaña,Rural,2,Avenida 28 # 56-21 Apto 190,Sí,Sí,Prepago,2024-04-20,Activo
+83,35,73.742.3636,TI,María Rojas Álvarez,2007-03-06,18,F,9°,maría87@yahoo.com,+57 350 456 7380,Norte de Santander,Villa del Rosario,Rural,1,Calle 71 # 44-81,No,Sí,Pospago,2025-06-20,Activo
+84,22,69.316.9934,TI,Sandra Martínez Gómez,2007-04-29,18,F,6°,sandramartínez@outlook.com,+57 310 297 6827,Nariño,Tumaco,Rural,3,Diagonal 47 # 89-47 Apto 576,No,Sí,Sin plan,2024-03-30,Activo
+85,14,28.660.2643,TI,Manuel Gutiérrez Castro,2011-08-18,14,M,9°,manuelgutiérrez@yahoo.com,+57 350 302 4567,Cesar,Valledupar,Urbana,2,Carrera 16 # 79-43,No,Sí,Prepago,2024-07-08,Activo
+86,4,86.376.2804,TI,Mónica Romero Silva,2007-10-01,18,F,9°,mónica.romero@outlook.com,+57 360 493 9907,Boyacá,Paipa,Urbana,2,Diagonal 69 # 29-11,No,Sí,Sin plan,2025-06-17,Inactivo
+87,47,18.252.5296,TI,Valentina Ruiz Ruiz,2010-07-26,15,F,10°,valentinaruiz@outlook.com,+57 360 643 6146,Sucre,Corozal,Urbana,3,Transversal 110 # 90-37 Apto 508,No,No,Pospago,2024-07-03,Activo
+88,18,1.013.531.057,TI,Isabella Vargas López,2007-11-26,17,F,7°,isabella.vargas@outlook.com,+57 350 295 2020,Huila,Garzón,Urbana,3,Carrera 113 # 15-38 Apto 244,Sí,Sí,Sin plan,2025-01-01,Activo
+89,46,49.982.3152,TI,Sebastián González Morales,2010-10-04,15,M,7°,sebastián75@yahoo.com,+57 351 773 5324,Córdoba,Lorica,Rural,1,Carrera 66 # 89-78,No,Sí,Prepago,2025-01-17,Activo
+90,22,48.354.4223,CC,Alejandra Silva Medina,2008-07-31,17,F,11°,alejandra.silva@outlook.com,+57 318 571 7500,Nariño,Tumaco,Rural,1,Avenida 22 # 19-75 Apto 596,Sí,No,Pospago,2025-01-22,Activo
+91,20,1.063.578.416,TI,Ana Medina Vargas,2010-06-14,15,F,9°,ana.medina@outlook.com,+57 315 809 8476,Valle del Cauca,Jamundí,Urbana,3,Carrera 130 # 77-8,No,Sí,Sin plan,2024-09-12,Activo
+92,3,29.124.1043,TI,Javier López González,2010-04-21,15,M,9°,javier.lópez@outlook.com,+57 321 530 6244,Risaralda,Santa Rosa de Cabal,Urbana,1,Avenida 95 # 46-58 Apto 321,No,No,Pospago,2025-06-02,Activo
+93,39,81.078.0418,TI,Alejandro López Vargas,2009-05-15,16,M,6°,alejandro54@gmail.com,+57 305 601 5370,Cesar,Valledupar,Urbana,3,Carrera 14 # 88-73 Apto 464,Sí,No,Sin plan,2025-04-08,Activo
+94,7,16.552.2777,TI,Iván Díaz Rojas,2008-07-17,17,M,11°,iván28@yahoo.com,+57 301 811 3047,Córdoba,Sahagún,Rural,1,Avenida 19 # 45-74 Apto 443,No,No,Sin plan,2024-05-25,Activo
+95,47,87.764.7686,TI,Sebastián Jiménez Jiménez,2010-02-02,15,M,11°,sebastiánjiménez@outlook.com,+57 351 861 7129,Sucre,Corozal,Urbana,2,Avenida 150 # 60-48 Apto 458,Sí,No,Prepago,2024-03-31,Activo
+96,29,80.680.9835,CC,Daniela Romero García,2010-02-06,15,F,11°,daniela.romero@gmail.com,+57 370 347 3954,Norte de Santander,Los Patios,Rural,3,Carrera 34 # 31-16,Sí,No,Prepago,2025-02-18,Activo
+97,45,61.322.7306,CC,Mauricio Castro Martínez,2008-03-25,17,M,8°,mcastro@gmail.com,+57 314 467 7476,Norte de Santander,Pamplona,Rural,1,Avenida 109 # 25-62,Sí,No,Sin plan,2024-10-24,Activo
+98,3,45.268.5072,TI,Santiago Sánchez Ramos,2009-12-21,15,M,9°,ssánchez@gmail.com,+57 300 165 8717,Risaralda,Santa Rosa de Cabal,Urbana,3,Calle 133 # 12-79,Sí,No,Prepago,2024-10-01,Activo
+99,36,61.355.0767,TI,Andrés Medina Moreno,2009-02-23,16,M,10°,andrésmedina@gmail.com,+57 351 670 1258,Huila,Campoalegre,Urbana,5,Avenida 23 # 86-64 Apto 324,No,Sí,Prepago,2024-07-20,Activo
+100,31,13.449.1175,TI,David Moreno Vargas,2010-02-19,15,M,6°,davidmoreno@yahoo.com,+57 360 148 8227,Huila,Garzón,Rural,1,Avenida 16 # 7-26 Apto 350,Sí,No,Pospago,2024-03-30,Activo
+101,9,62.426.3243,CC,Carolina Álvarez Martínez,2007-01-08,18,F,7°,cálvarez@outlook.com,+57 370 682 8591,Boyacá,Sogamoso,Rural,2,Avenida 128 # 74-57,No,Sí,Pospago,2025-03-01,Activo
+102,26,11.908.3848,CC,Ana Rojas Pérez,2007-09-01,18,F,8°,ana45@gmail.com,+57 370 356 3010,Córdoba,Cereté,Rural,1,Carrera 94 # 71-78,Sí,No,Sin plan,2024-10-07,Activo
+103,9,46.501.0176,TI,Felipe Ramos Díaz,2011-05-22,14,M,10°,felipe.ramos@outlook.com,+57 311 563 3514,Boyacá,Sogamoso,Rural,1,Transversal 23 # 24-24,No,Sí,Pospago,2024-09-22,Activo
+104,15,15.624.0256,CC,Óscar Sánchez González,2011-03-28,14,M,7°,óscar95@hotmail.com,+57 370 248 6508,Caldas,La Dorada,Urbana,3,Avenida 138 # 91-87 Apto 604,No,No,Prepago,2024-05-01,Inactivo
+105,50,46.787.9134,TI,Natalia Hernández Mendoza,2009-05-04,16,F,7°,natalia.hernández@gmail.com,+57 314 848 9787,Santander,Floridablanca,Rural,2,Transversal 107 # 46-96,Sí,Sí,Pospago,2024-06-18,Activo
+106,43,95.396.2170,TI,Jorge Castillo Muñoz,2010-01-11,15,M,7°,jorgecastillo@outlook.com,+57 350 500 8134,Risaralda,La Virginia,Rural,1,Transversal 30 # 46-1 Apto 220,Sí,No,Prepago,2024-06-11,Activo
+107,11,85.630.8436,CC,Sandra Romero Ruiz,2009-05-25,16,F,7°,sandraromero@gmail.com,+57 315 689 1116,Cundinamarca,Chía,Urbana,2,Calle 149 # 8-99,No,No,Sin plan,2025-04-17,Activo
+108,6,52.220.8245,TI,Juliana Ortiz Sánchez,2012-02-03,13,F,7°,julianaortiz@gmail.com,+57 361 331 7207,Risaralda,La Virginia,Urbana,4,Transversal 83 # 6-64,No,No,Prepago,2024-05-05,Activo
+109,13,99.515.5760,TI,Camilo Rodríguez Castro,2012-05-01,13,M,11°,camilo.rodríguez@gmail.com,+57 371 419 8869,Caldas,Chinchiná,Urbana,1,Diagonal 59 # 59-71 Apto 116,Sí,No,Prepago,2025-09-19,Activo
+110,16,95.614.4723,CC,Diana Díaz Ruiz,2009-09-26,16,F,7°,ddíaz@hotmail.com,+57 305 288 8178,Huila,Pitalito,Urbana,1,Transversal 40 # 81-3 Apto 495,No,Sí,Sin plan,2024-11-10,Inactivo
+111,36,83.210.3065,TI,Pablo Martínez Mendoza,2008-08-08,17,M,9°,pablo21@outlook.com,+57 305 690 7368,Huila,Campoalegre,Urbana,1,Transversal 41 # 99-4,No,Sí,Prepago,2024-07-30,Activo
+112,5,40.705.2199,CC,Santiago Álvarez Gómez,2011-05-13,14,M,9°,santiagoálvarez@gmail.com,+57 361 920 5956,Córdoba,Sahagún,Urbana,1,Transversal 45 # 7-43,Sí,No,Pospago,2024-04-11,Activo
+113,32,53.581.1037,TI,Andrea Silva López,2006-12-01,18,F,8°,andrea.silva@outlook.com,+57 350 865 3617,Boyacá,Chiquinquirá,Urbana,2,Avenida 62 # 9-56 Apto 109,No,No,Prepago,2025-06-21,Activo
+114,36,18.483.9778,CC,Alejandro Hernández Rodríguez,2008-05-16,17,M,6°,alejandrohernández@hotmail.com,+57 371 154 2678,Huila,Campoalegre,Urbana,3,Transversal 122 # 68-21,No,No,Pospago,2024-02-05,Activo
+115,33,44.203.2771,TI,Sebastián Jiménez Torres,2011-03-13,14,M,8°,sebastián19@outlook.com,+57 361 576 7280,Meta,Acacías,Urbana,4,Diagonal 41 # 85-26,No,No,Prepago,2024-10-02,Inactivo
+116,6,66.435.4606,TI,Santiago Romero Jiménez,2008-05-26,17,M,10°,santiagoromero@gmail.com,+57 350 963 3563,Risaralda,La Virginia,Urbana,3,Calle 9 # 40-85,Sí,No,Pospago,2025-01-25,Activo
+117,22,46.337.8747,TI,Sandra Medina González,2008-03-16,17,F,11°,sandra87@hotmail.com,+57 361 444 1641,Nariño,Tumaco,Rural,1,Carrera 34 # 99-52 Apto 320,No,No,Prepago,2025-03-27,Activo
+118,2,8.347.3255,TI,Sara Gutiérrez Medina,2011-01-19,14,F,9°,saragutiérrez@hotmail.com,+57 350 303 5542,Quindío,Armenia,Urbana,2,Transversal 102 # 69-91,No,Sí,Pospago,2024-10-07,Activo
+119,9,70.607.1191,CC,Adriana García Muñoz,2011-11-19,13,F,10°,adriana40@hotmail.com,+57 302 282 3457,Boyacá,Sogamoso,Rural,3,Transversal 7 # 58-51 Apto 107,Sí,Sí,Prepago,2024-02-24,Activo
+120,21,51.197.6039,CC,Édgar Rojas Gómez,2008-08-03,17,M,9°,édgarrojas@hotmail.com,+57 317 425 3482,Caldas,Villamaría,Rural,1,Calle 99 # 34-76,No,Sí,Prepago,2025-02-05,Activo
+121,41,92.537.1735,TI,Paola Medina Rojas,2010-07-05,15,F,7°,paola11@yahoo.com,+57 315 622 2402,Santander,Bucaramanga,Urbana,3,Avenida 134 # 61-95,No,Sí,Pospago,2025-05-31,Activo
+122,38,74.675.6095,CC,Daniela Pérez Moreno,2010-03-24,15,F,11°,daniela.pérez@hotmail.com,+57 304 361 3178,Sucre,Sampués,Urbana,3,Diagonal 150 # 36-43 Apto 240,No,No,Sin plan,2025-05-29,Activo
+123,26,1.082.129.959,CC,Javier Silva Castro,2008-11-21,16,M,8°,javier.silva@yahoo.com,+57 350 792 4972,Córdoba,Cereté,Rural,1,Diagonal 150 # 87-96 Apto 587,No,No,Prepago,2025-08-16,Activo
+124,3,17.773.9510,CC,Sandra Vargas Rojas,2011-05-10,14,F,10°,sandra75@gmail.com,+57 360 321 5894,Risaralda,Santa Rosa de Cabal,Urbana,4,Transversal 149 # 83-91,No,No,Prepago,2024-05-26,Activo
+125,37,57.334.7772,TI,Juliana Vargas Torres,2008-10-15,17,F,7°,juliana78@gmail.com,+57 305 514 9777,Huila,Pitalito,Urbana,5,Calle 126 # 96-38 Apto 178,No,No,Prepago,2024-05-09,Activo
+126,7,71.507.7718,CC,Diana Mendoza Gómez,2011-07-18,14,F,8°,diana.mendoza@outlook.com,+57 306 958 1561,Córdoba,Sahagún,Rural,2,Calle 126 # 18-29 Apto 249,No,No,Prepago,2024-05-08,Inactivo
+127,28,19.967.0062,CC,Mauricio Morales Jiménez,2007-12-25,17,M,7°,mmorales@gmail.com,+57 360 535 8504,Bolívar,Magangué,Rural,3,Transversal 95 # 79-89,No,No,Sin plan,2024-03-16,Activo
+128,20,38.085.7471,TI,Cristian Ruiz Sánchez,2010-01-25,15,M,11°,cristianruiz@gmail.com,+57 315 792 2455,Valle del Cauca,Jamundí,Urbana,1,Transversal 68 # 80-98,No,No,Sin plan,2025-04-16,Activo
+129,36,57.248.7808,TI,Camila Vargas Martínez,2009-01-01,16,F,9°,camilavargas@outlook.com,+57 303 692 3801,Huila,Campoalegre,Urbana,2,Diagonal 31 # 16-88,No,Sí,Pospago,2024-04-03,Activo
+130,9,28.412.2877,TI,Juliana Ramírez Gutiérrez,2008-07-26,17,F,9°,juliana.ramírez@yahoo.com,+57 302 556 2090,Boyacá,Sogamoso,Rural,2,Carrera 41 # 48-85 Apto 229,No,Sí,Pospago,2025-03-04,Activo
+131,28,1.077.797.220,TI,Óscar Álvarez García,2009-12-06,15,M,7°,óálvarez@yahoo.com,+57 310 160 5126,Bolívar,Magangué,Rural,2,Transversal 27 # 99-53,Sí,Sí,Prepago,2024-05-01,Activo
+132,43,70.215.1337,CC,Manuel Jiménez Torres,2007-05-18,18,M,11°,manuel45@gmail.com,+57 315 970 6528,Risaralda,La Virginia,Rural,1,Carrera 107 # 37-53,No,Sí,Prepago,2025-04-04,Activo
+133,27,13.127.0570,TI,Alejandra López Cruz,2010-11-21,14,F,6°,alejandra.lópez@yahoo.com,+57 318 305 5310,Antioquia,Rionegro,Urbana,3,Calle 57 # 98-41 Apto 533,No,No,Sin plan,2024-03-23,Inactivo
+134,11,88.437.0755,TI,Camilo Mendoza Romero,2008-03-27,17,M,11°,camilomendoza@hotmail.com,+57 361 668 8218,Cundinamarca,Chía,Urbana,2,Calle 116 # 99-95 Apto 436,No,Sí,Prepago,2025-04-19,Activo
+135,36,90.874.3299,TI,Fernando Cruz Castillo,2012-01-31,13,M,8°,fernandocruz@hotmail.com,+57 303 473 1519,Huila,Campoalegre,Urbana,3,Transversal 56 # 71-4,No,No,Pospago,2025-01-08,Activo
+136,19,22.331.0674,CC,Catalina Díaz Rojas,2011-04-15,14,F,6°,catalina59@hotmail.com,+57 370 661 7349,Cauca,Santander de Quilichao,Rural,1,Calle 145 # 80-15 Apto 206,No,Sí,Sin plan,2024-02-01,Activo
+137,21,96.530.2739,TI,María Hernández Rodríguez,2012-04-26,13,F,7°,maríahernández@outlook.com,+57 360 480 7078,Caldas,Villamaría,Rural,2,Carrera 86 # 20-31 Apto 289,Sí,Sí,Pospago,2024-04-27,Activo
+138,3,68.746.1187,TI,Miguel Gutiérrez Castillo,2011-05-12,14,M,8°,miguel.gutiérrez@outlook.com,+57 318 269 4967,Risaralda,Santa Rosa de Cabal,Urbana,4,Avenida 142 # 73-77 Apto 302,No,No,Prepago,2024-11-07,Activo
+139,19,37.623.7099,TI,María Gómez Muñoz,2012-07-03,13,F,9°,mgómez@yahoo.com,+57 315 392 4753,Cauca,Santander de Quilichao,Rural,2,Carrera 2 # 37-79,Sí,Sí,Sin plan,2024-04-12,Activo
+140,32,79.339.5378,TI,Jorge Mendoza Sánchez,2008-01-02,17,M,8°,jorgemendoza@gmail.com,+57 371 291 7678,Boyacá,Chiquinquirá,Urbana,2,Diagonal 117 # 97-27,No,No,Prepago,2024-11-14,Activo
+141,49,10.147.8891,CC,Lorena Ramírez Romero,2010-12-21,14,F,11°,lorena.ramírez@yahoo.com,+57 351 667 5449,Cundinamarca,Soacha,Urbana,2,Diagonal 102 # 35-5,No,No,Sin plan,2024-07-29,Activo
+142,8,70.371.3750,CC,Mauricio Sánchez Romero,2007-05-01,18,M,6°,mauricio.sánchez@gmail.com,+57 350 392 6147,Córdoba,Montelíbano,Rural,3,Diagonal 117 # 41-80,No,Sí,Pospago,2025-03-06,Activo
+143,18,66.895.4530,CC,Pablo Torres Medina,2009-09-04,16,M,8°,pablo37@gmail.com,+57 301 712 4068,Huila,Garzón,Urbana,2,Calle 18 # 9-79,No,No,Prepago,2024-08-29,Activo
+144,42,14.117.2352,TI,Alejandra Gómez Álvarez,2011-03-06,14,F,11°,alejandra17@outlook.com,+57 303 965 4919,Quindío,Armenia,Rural,1,Calle 19 # 33-93 Apto 165,No,No,Pospago,2025-02-09,Activo
+145,46,22.773.2514,TI,Édgar Martínez Jiménez,2011-04-26,14,M,8°,édgarmartínez@hotmail.com,+57 360 338 5331,Córdoba,Lorica,Rural,1,Calle 93 # 86-91,Sí,Sí,Pospago,2024-02-16,Activo
+146,38,33.304.2198,TI,José Cruz Gómez,2010-01-16,15,M,11°,josé.cruz@gmail.com,+57 361 777 7253,Sucre,Sampués,Urbana,2,Transversal 51 # 21-15 Apto 553,No,Sí,Prepago,2024-10-28,Activo
+147,36,50.593.0419,TI,Fernando Mendoza González,2010-10-17,15,M,10°,fernando.mendoza@gmail.com,+57 302 192 4100,Huila,Campoalegre,Urbana,2,Carrera 91 # 70-27 Apto 429,No,No,Pospago,2024-04-10,Inactivo
+148,10,80.581.6605,CC,José Ortiz Sánchez,2010-10-08,15,M,11°,josé.ortiz@gmail.com,+57 370 829 4880,Tolima,Mariquita,Urbana,3,Calle 82 # 89-91 Apto 293,No,No,Sin plan,2024-10-01,Activo
+149,48,86.258.0317,TI,Daniel Cruz González,2007-10-24,18,M,11°,daniel46@yahoo.com,+57 303 751 6773,Norte de Santander,Ocaña,Rural,1,Transversal 128 # 64-99,No,Sí,Sin plan,2024-02-02,Activo
+150,9,33.651.3398,CC,Mauricio Rodríguez Castillo,2011-10-13,14,M,8°,mauricio.rodríguez@gmail.com,+57 371 339 1172,Boyacá,Sogamoso,Rural,1,Avenida 48 # 79-69,Sí,Sí,Pospago,2024-08-03,Activo
